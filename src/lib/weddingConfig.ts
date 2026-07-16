@@ -11,6 +11,7 @@ export const weddingConfig = {
 
   venue: {
     name: "VOLN Villa",
+    blurb: "An elegant yet cozy setting, VOLN Villa is where refined details meet genuine warmth — exactly the atmosphere we wanted for our celebration.", 
     address: "Mahalla Tanta Rd, Before Elhayatem Enterance",
     mapsUrl: "https://maps.app.goo.gl/81SfLmq3jG3Yaw2b9",
   },
